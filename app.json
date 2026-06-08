@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Төмөр Зам",
+    "slug": "tomorzamapp",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icons/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.guren.exam",
+      "versionCode": 10
+    },
+    "ios": {
+      "bundleIdentifier": "com.guren.exam",
+      "buildNumber": "1.1.0"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8349b945-738e-4845-addd-b80d226ae0f9"
+      }
+    },
+    "owner": "tomorsukh.job"
+  }
+}

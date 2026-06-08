@@ -1,0 +1,176 @@
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Ubuntu", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  background: #f5f6fb;
+  color: #111;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #111827;
+  color: #fff;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.brand {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.tab {
+  background: transparent;
+  color: #cbd5e1;
+  border: 1px solid #1f2937;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+
+.logout {
+  margin-top: auto;
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.content {
+  padding: 24px;
+}
+
+.form {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  display: grid;
+  gap: 8px;
+}
+
+.form label {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.form input,
+.form select,
+.form textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  font: inherit;
+}
+
+.form textarea {
+  min-height: 80px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.form-actions button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+}
+
+.form-actions .secondary {
+  background: #e5e7eb;
+  color: #111;
+}
+
+.card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  max-width: 420px;
+  margin: 40px auto;
+}
+
+.auth input {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.auth button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+}
+
+.status {
+  font-size: 12px;
+  color: #64748b;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+}
+
+table th, table td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.link {
+  background: transparent;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.link.danger {
+  color: #dc2626;
+}
+
+.error {
+  color: #b91c1c;
+  margin-bottom: 8px;
+}
+
+.hint {
+  margin-top: 10px;
+  color: #6b7280;
+  font-size: 12px;
+}
