@@ -16,11 +16,14 @@
     ],
     "android": {
       "package": "com.guren.exam",
-      "versionCode": 10
+      "versionCode": 13
     },
     "ios": {
       "bundleIdentifier": "com.guren.exam",
-      "buildNumber": "1.1.0"
+      "buildNumber": "1.1.0",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "extra": {
       "eas": {

@@ -53,18 +53,43 @@ export function useLesson(id) {
 }
 
 // Returns the question list for a given category + difficulty.
+function shuffleItems(items) {
+  const shuffled = [...items];
+  for (let i = shuffled.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return shuffled;
+}
+
+function randomizeQuestion(question) {
+  const choices = question.choices || [];
+  if (!choices.length) return question;
+
+  const shuffledChoices = shuffleItems(
+    choices.map((choice, originalIndex) => ({ choice, originalIndex }))
+  );
+
+  return {
+    ...question,
+    choices: shuffledChoices.map((item) => item.choice),
+    answerIndex: shuffledChoices.findIndex((item) => item.originalIndex === question.answerIndex),
+  };
+}
+
 export function useExamQuestions(category, difficulty) {
   const { exams } = useContent();
   return useMemo(() => {
     if (!difficulty) return [];
     const key = (category || "all").toLowerCase();
-    const exam = exams.find((e) => {
+    const matchingExams = exams.filter((e) => {
       if (String(e.difficulty) !== String(difficulty)) return false;
       if (key === "all") return true;
       return (e.category || "").toLowerCase() === key;
     });
-    if (!exam) return [];
     const count = parseInt(difficulty, 10);
-    return Number.isFinite(count) ? exam.questions.slice(0, count) : exam.questions;
+    const questions = matchingExams.flatMap((e) => e.questions || []);
+    const randomized = shuffleItems(questions).map(randomizeQuestion);
+    return Number.isFinite(count) ? randomized.slice(0, count) : randomized;
   }, [exams, category, difficulty]);
 }

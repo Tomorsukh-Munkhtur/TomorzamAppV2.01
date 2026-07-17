@@ -21,6 +21,13 @@ export const CATEGORIES = [
     icon: "🛠️",
     description: "Гүйцэтгэх дараалал, ажиллагаа",
   },
+  {
+    key: "signal",
+    label: "Дохиолол",
+    short: "Дохиолол",
+    icon: "🚦",
+    description: "Дохиоллын журам, ашиглалт",
+  },
 ];
 
 export const DIFFICULTIES = [

@@ -41,6 +41,7 @@ export const categoryColors = {
   order: { color: "#4F46E5", soft: "#EEF2FF" },
   rule: { color: "#0EA5E9", soft: "#E0F2FE" },
   procedure: { color: "#10B981", soft: "#D1FAE5" },
+  signal: { color: "#DC2626", soft: "#FEE2E2" },
   default: { color: "#64748B", soft: "#F1F5F9" },
 };
 
